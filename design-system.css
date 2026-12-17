@@ -106,6 +106,7 @@
   /* Restrained hover effects. */
   --hover-opacity: 0.88;
   --transition-duration: 200ms;
+  --card-title-hover-duration: 500ms;
   --underline-offset: 0.2em;
   --underline-width: 1px;
 }
@@ -151,5 +152,6 @@
 @media (prefers-reduced-motion: reduce) {
   :root {
     --transition-duration: 0ms;
+    --card-title-hover-duration: 0ms;
   }
 }

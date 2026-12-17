@@ -25,6 +25,7 @@ function layout({ title, page, description, content }) {
   <meta name="description" content="${escape(description)}">
   <link rel="stylesheet" href="design-system.css">
   <link rel="stylesheet" href="styles.css">
+  <script src="scripts/text-selection.js" defer></script>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>

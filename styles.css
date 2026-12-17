@@ -15,6 +15,11 @@ body {
   color: var(--color-selection-text);
 }
 
+html.mouse-selection-released ::selection {
+  background-color: transparent;
+  color: currentColor;
+}
+
 h1, h2, h3, p, figure { margin: 0; }
 
 h1 {
@@ -118,6 +123,8 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 
 .card-title {
   display: block;
+  position: relative;
+  inline-size: fit-content;
   margin-block-start: var(--card-title-gap);
   font: var(--weight-regular) var(--size-card)/var(--line-heading) var(--font-heading);
 }
@@ -129,8 +136,27 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 }
 
 @media (hover: hover) {
-  .header-inner a:hover, .project-card:hover .card-title { text-decoration: underline; }
-  .project-card:hover img { opacity: var(--hover-opacity); }
+  .header-inner a:hover { text-decoration: underline; }
+  .project-card img:hover { opacity: var(--hover-opacity); }
+
+  .card-title::after {
+    content: "";
+    position: absolute;
+    inset: -2px -4px;
+    pointer-events: none;
+    background:
+      linear-gradient(currentColor 0 0) top,
+      linear-gradient(currentColor 0 0) left,
+      linear-gradient(currentColor 0 0) bottom,
+      linear-gradient(currentColor 0 0) right;
+    background-size:
+      var(--outline-length, 0%) var(--underline-width),
+      var(--underline-width) var(--outline-length, 0%);
+    background-repeat: no-repeat;
+    transition: background-size var(--card-title-hover-duration) ease;
+  }
+
+  .card-title:hover::after { --outline-length: 100%; }
 }
 
 .page {

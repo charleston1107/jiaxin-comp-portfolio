@@ -126,8 +126,9 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 
 .card-description {
   display: block;
+  margin-block-start: var(--card-description-gap);
   color: var(--color-secondary);
-  font-size: var(--size-body);
+  font: var(--weight-light) var(--size-body)/var(--line-body) var(--font-body);
 }
 
 @media (hover: hover) {
@@ -238,4 +239,12 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 }
 
 .about-portrait { inline-size: min(100%, var(--portrait-max-width)); }
+
+@media (min-width: 768px) {
+  .about-page {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    align-items: start;
+  }
+}
+
 .cv-content iframe { block-size: var(--cv-height); }

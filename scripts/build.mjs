@@ -118,17 +118,18 @@ const about = layout({
   title: `About | ${name}`,
   page: "about",
   description: "About Jiaxin Wang, HCI researcher, designer, and digital artist.",
-  content: `<main id="main" class="container page">
+  content: `<main id="main" class="container page about-page">
     <div class="prose">
       <h1>About</h1>
       <p>I am Jiaxin Wang, or Charleston.</p>
-      <p>I am an HCI researcher, designer, and digital artist. I am pursuing a dual degree at Duke Kunshan University &amp; Duke University, majoring in Computation and Design, Digital Media track.</p>
-      <p>My main research interest is designing for wellbeing through participatory design, research-through-design, and soma design methods, particularly within embodied and tangible interaction.</p>
-      <p>I have worked on HCI research projects spanning embodied interaction for children’s learning, co-design for accessibility, and autobiographical soma design for wellbeing.</p>
+      <p>I am a designer, researcher, and digital artist working across digital and tangible media. I am pursuing a dual degree at Duke Kunshan University &amp; Duke University, majoring in Computation and Design, Digital Media track.</p>
+      <p>My research explores how design and technology can represent embodied experiences, support mindfulness and wellbeing, and deepen our engagement with our bodies and the physical world.</p>
+      <p>My work spans AI-assisted textile pattern generation, soma design, embodied interaction, and speculative and critical design.
+        Through computational experimentation, physical making, and human-centered research, I explore how technology can express bodily experiences, translate embodied craft knowledge, and create new possibilities for mindfulness and wellbeing.</p>
       <address>
         email: <a href="mailto:jw848@duke.edu">jw848@duke.edu</a><br>
         phone: <a href="tel:+8619878378408">+86 19878378408</a><br>
-        linkedin: <a href="https://www.linkedin.com/in/charleston-wang-ba2636286/">https://www.linkedin.com/in/charleston-wang-ba2636286/</a>
+        linkedin: <a href="https://www.linkedin.com/in/jiaxin-wang-ba2636286/">https://www.linkedin.com/in/jiaxin-wang-ba2636286/</a>
       </address>
     </div>
     <figure class="about-portrait">

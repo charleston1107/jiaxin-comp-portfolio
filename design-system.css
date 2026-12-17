@@ -19,6 +19,7 @@
   /* Type families, sizes, and weights. H1 and gallery titles use the display family. */
   --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-heading: "Space Grotesk", var(--font-body);
+  --weight-light: 300;
   --weight-regular: 400;
   --weight-medium: 500;
   --size-h1: 48px;
@@ -26,7 +27,7 @@
   --size-h3: 15px;
   --size-subtitle: 18px;
   --size-body: 13px;
-  --size-card: 15px;
+  --size-card: 17px;
   --size-nav: 14px;
   --size-caption: 12px;
   --line-h1: 1.12;
@@ -77,6 +78,7 @@
   --gallery-top-gap: 32px;
   --thumbnail-ratio: 3 / 2;
   --card-title-gap: 10px;
+  --card-description-gap: 6px;
 
   /* Project detail text. */
   --project-title-max-width: 100%;
@@ -135,7 +137,6 @@
     --size-h3: 16px;
     --size-subtitle: 16px;
     --size-body: 15px;
-    --size-card: 15px;
     --size-nav: 14px;
     --nav-height: 56px;
     --nav-gap: 20px;

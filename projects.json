@@ -1,0 +1,335 @@
+[
+  {
+    "id": 1,
+    "slug": "project-1",
+    "order": 1,
+    "title": "CORTEXA",
+    "subtitle": "When Data Privacy Reaches the Mind.",
+    "description": [
+      "With the evolution of technology toward cognitive extraction, where consciousness becomes data, this project provokes discourse on the shifting ethical principles and practices for data collection and the significance of digital data as a form of personal identity. It contrasts data ethics and bioethics, highlighting how biomedical consent is generally framed as a matter of high ethical consequence, while terms mentioned in digital data agreements are usually overlooked.",
+      "Through a speculative, futuristic lens where a brain-computer interface (BCI) combines continuous cognitive data capture and biomedical operations, this project uses semiotic and critical communication to emphasize the lack of informed consent necessary in digital data transparency."
+    ],
+    "thumbnail": {
+      "src": "assets/thumbnails/Cortexa_1.jpg",
+      "alt": "A figure in white stands beside a laptop and a prototype in the CORTEXA installation.",
+      "width": 1200,
+      "height": 799
+    },
+    "images": [
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P1 (1).webp",
+        "alt": "CORTEXA, portfolio board 1",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P2.webp",
+        "alt": "CORTEXA, portfolio board 2",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P3.webp",
+        "alt": "CORTEXA, portfolio board 3",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P4.webp",
+        "alt": "CORTEXA, portfolio board 4",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P5.webp",
+        "alt": "CORTEXA, portfolio board 5",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P6.webp",
+        "alt": "CORTEXA, portfolio board 6",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P7.webp",
+        "alt": "CORTEXA, portfolio board 7",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P8.webp",
+        "alt": "CORTEXA, portfolio board 8",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P9.webp",
+        "alt": "CORTEXA, portfolio board 9",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P10.webp",
+        "alt": "CORTEXA, portfolio board 10",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P11.webp",
+        "alt": "CORTEXA, portfolio board 11",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Cortexa_1/Cortexa_P12.webp",
+        "alt": "CORTEXA, portfolio board 12",
+        "width": 4000,
+        "height": 2250
+      }
+    ],
+    "videos": [
+      {
+        "type": "embed",
+        "src": "https://player.vimeo.com/video/1170742212",
+        "title": "CORTEXA product launch film"
+      }
+    ],
+    "credits": [
+      "Micah Davis (diagram design and terms writing)",
+      "Junyi Yu (photography)",
+      "Ella Guidry (voice acting)"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "project-2",
+    "order": 2,
+    "title": "A Dissociated Mind",
+    "cardTitle": "Dissociated Mind",
+    "subtitle": "A Future Where We Dissociate with Our Bodies.",
+    "description": [
+      "My project examines the profound impact of pervasive screen use on human engagement with the tangible world.",
+      "In an era where the virtual world within screens often replaces the tangible world, excessive use of screens reshapes human embodiment and engagement with physical reality.",
+      "This project uses depersonalization-derealization disorder (DPDR) as a lens to magnify the harmful consequences of screen use. Through the narrative of a young person in despair from the 2050s, along with an interactive installation simulating the suffocating experience living in this speculative world, the project leads the audience to reflect on their own behaviors regarding digital interfaces and dissociation with physical reality."
+    ],
+    "thumbnail": {
+      "src": "assets/thumbnails/Dissociated_2.jpg",
+      "alt": "A performer faces her reflection in the blue-lit installation.",
+      "width": 3673,
+      "height": 2755
+    },
+    "images": [
+      {
+        "src": "assets/projects/Dissociated_2/Dissociated_P1.webp",
+        "alt": "Dissociated Mind, portfolio board 1",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Dissociated_2/Dissociated_P2.webp",
+        "alt": "Dissociated Mind, portfolio board 2",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Dissociated_2/Dissociated_P3.webp",
+        "alt": "Dissociated Mind, portfolio board 3",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Dissociated_2/Dissociated_P4.webp",
+        "alt": "Dissociated Mind, portfolio board 4",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Dissociated_2/Dissociated_P5.webp",
+        "alt": "Dissociated Mind, portfolio board 5",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Dissociated_2/Dissociated_P6.webp",
+        "alt": "Dissociated Mind, portfolio board 6",
+        "width": 4000,
+        "height": 2250
+      }
+    ],
+    "videos": [
+      {
+        "type": "embed",
+        "src": "https://www.youtube.com/embed/w_Iae13vLbQ",
+        "title": "A Dissociated Mind installation"
+      },
+      {
+        "type": "embed",
+        "src": "https://www.youtube.com/embed/HMo73LfUYOs",
+        "title": "A Dissociated Mind narrative video"
+      }
+    ],
+    "credits": []
+  },
+  {
+    "id": 4,
+    "slug": "project-4",
+    "order": 3,
+    "title": "TUI WooGu",
+    "subtitle": "A tangible learning experience for food education and embodied interaction.",
+    "description": [
+      "Farming, essential to human civilization, has become increasingly disconnected from everyday life, especially for children. This research highlights the need for farming education to enhance children’s understanding of plants, environmental responsibility, and food choices. Traditional methods often struggle with engagement, leading us to develop WooGu, an educational game that integrates digital devices, tangible user interfaces (TUIs), and embodied physical interactions. WooGu provides multimodal cues and encourages physical engagement through a combination of augmented digital visual elements and 3D-printed tools with integrated sensors, supporting embodied farming operations.",
+      "Evaluated with 15 children aged 5–12, WooGu enhanced their knowledge of farming, engagement, and attitudes toward agriculture. The study also found that children showed greater appreciation for farming and expressed a desire to innovate agricultural practices. These findings suggest that adopting embodied interactions and multimodal feedback can improve children’s learning of agricultural concepts."
+    ],
+    "thumbnail": {
+      "src": "assets/thumbnails/WooGu2.png",
+      "alt": "WooGu game components include model farming tools, land tiles, knowledge cards, and a digital device.",
+      "width": 2700,
+      "height": 1800
+    },
+    "images": [],
+    "videos": [],
+    "credits": [
+      "Jiaxin Wang, Yili Wen, Hongni Ye, Liang He, Min Fan, and Xin Tong. 2025. “I Want to Use Technology to Help Farmers in the Future”: Enhancing Children’s Understanding of Farming through Tangible User Interfaces and Embodied Interaction. Proceedings of the 24th Interaction Design and Children (IDC ’25), 69–80. https://doi.org/10.1145/3713043.3728865"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "project-5",
+    "order": 4,
+    "title": "“The Patient Character and I Can Understand Each Other”: Learning Mindful Eating for Binge-Eating Through Helping a Relatable AI Patient",
+    "cardTitle": "Mindful Line",
+    "subtitle": "MindfuLine is a tangible AI voice experience that teaches mindful-eating concepts through role-play.",
+    "description": [
+      "Mindful-eating psychoeducation can help people understand and reflect on their eating experiences. Although HCI has explored technologies for eating-disorder recovery and mindful-eating practice, less is known about how interactive systems can support such learning and reflection. We present MindfuLine, a tangible AI voice experience in which users role-play an intern at a fictional hospital.",
+      "They listen to a patient experiencing binge eating, consult a mentor, and apply mindful-eating knowledge to support the patient. In a between-subject study with 16 participants with bulimia nervosa (BN) or binge eating disorder (BED), we compared MindfuLine with passively observing a standardized version of the same role-based narrative and learning content. MindfuLine participants described connecting knowledge to relatable situations, articulating conceptual understanding, and reflecting on its personal relevance. We contribute design insights for role-based, reflective psychoeducation on sensitive health topics."
+    ],
+    "thumbnail": {
+      "src": "assets/thumbnails/MindfuLine_5.png",
+      "alt": "A fictional hospital intern handbook sits beside the MindfuLine tabletop device.",
+      "width": 2700,
+      "height": 1800
+    },
+    "images": [
+      {
+        "src": "assets/projects/MindfuLine_5/MindfuLine_P1_compressed.webp",
+        "alt": "Mindful Line, portfolio board 1",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/MindfuLine_5/MindfuLine_P2_compressed.webp",
+        "alt": "Mindful Line, portfolio board 2",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/MindfuLine_5/MindfuLine_P3.webp",
+        "alt": "Mindful Line, portfolio board 3",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/MindfuLine_5/MindfuLine_P4.webp",
+        "alt": "Mindful Line, portfolio board 4",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/MindfuLine_5/MindfuLine_P5_compressed.webp",
+        "alt": "Mindful Line, portfolio board 5",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/MindfuLine_5/MindfuLine_P6.webp",
+        "alt": "Mindful Line, portfolio board 6",
+        "width": 4000,
+        "height": 2250
+      }
+    ],
+    "videos": null,
+    "credits": [
+      "NibbleBuddy: A Fragmented Plate and Soft Robotic Dining Companion for Eating Disorder. Position paper accepted to the DIS ’26 workshop Beyond Interfaces: The Future of Edible Interactions.",
+      "MindfuLine manuscript submitted to CHI ’27."
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "project-6",
+    "order": 5,
+    "title": "Sewing Emotions",
+    "subtitle": "A tangible and AI system design project about emotional awareness, expression, and soothing.",
+    "description": [
+      "Sewing Emotions is a system that combines a physical sewing kit with a website with AI image generation. It guides users through accessible sewing activities during emotional distress, aiming to encourage emotional awareness and expression while supporting sensory grounding through the action of sewing.",
+      "Sensory grounding techniques help people calm down when feeling overwhelmed by focusing on multisensory experiences including sound, smell, sight, and touch. Crafts have also been used as a medium of therapy and can help people feel better (Bukhave et al., 2025). This project focuses on using handcraft as a form of sensory grounding.",
+      "In this project, I focus on how the action of sewing, which combines tactile sensation, rhythmic movement, and creative expression through making, can be used as a grounding technique to help people regulate their emotions. The system includes a physical sewing kit with different materials and textures, and a website that provides guided sewing activities based on users’ emotional states. The website uses AI image generation to create personalized sewing patterns and prompts that resonate with users’ feelings."
+    ],
+    "thumbnail": {
+      "src": "assets/thumbnails/SewingEmo_6.png",
+      "alt": "Illustrated journey map for the Sewing Emotions project.",
+      "width": 1800,
+      "height": 1350
+    },
+    "images": [
+      {
+        "src": "assets/projects/Sewing_6/Sewing_P1.webp",
+        "alt": "Sewing Emotions, portfolio board 1",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Sewing_6/Sewing_P2.webp",
+        "alt": "Sewing Emotions, portfolio board 2",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Sewing_6/Sewing_P3.webp",
+        "alt": "Sewing Emotions, portfolio board 3",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Sewing_6/Sewing_P4.webp",
+        "alt": "Sewing Emotions, portfolio board 4",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Sewing_6/Sewing_P5.webp",
+        "alt": "Sewing Emotions, portfolio board 5",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Sewing_6/Sewing_P6.webp",
+        "alt": "Sewing Emotions, portfolio board 6",
+        "width": 4000,
+        "height": 2250
+      }
+    ],
+    "videos": null,
+    "credits": []
+  },
+  {
+    "id": 7,
+    "slug": "project-7",
+    "order": 6,
+    "title": "I Want to Learn Crochet",
+    "subtitle": "An autobiographical study of learning, AI guidance, and handcraft practice.",
+    "description": [
+      "This ongoing research project follows the process of learning crochet while reflecting on AI support, embodied knowledge, frustration, and the rhythms of skill acquisition."
+    ],
+    "thumbnail": {
+      "src": "assets/thumbnails/crochet_7.jpg",
+      "alt": "An AI-guided crochet interface shown alongside a circular crochet chart.",
+      "width": 1200,
+      "height": 783
+    },
+    "images": [],
+    "videos": null,
+    "credits": []
+  }
+]

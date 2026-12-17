@@ -1,0 +1,143 @@
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("assets/fonts/space-grotesk-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Type families, sizes, and weights. H1 and gallery titles use the display family. */
+  --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Space Grotesk", var(--font-body);
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --size-h1: 48px;
+  --size-h2: 20px;
+  --size-h3: 15px;
+  --size-subtitle: 18px;
+  --size-body: 14px;
+  --size-card: 13px;
+  --size-nav: 14px;
+  --size-caption: 13px;
+  --line-h1: 1.12;
+  --line-heading: 1.25;
+  --line-subtitle: 1.4;
+  --line-body: 1.6;
+  --line-caption: 1.45;
+  --line-nav: 1.25;
+  --tracking-display: -0.025em;
+  --tracking-body: normal;
+
+  /* Single light palette and keyboard focus. */
+  --color-background: #fff;
+  --color-text: #0d0d0d;
+  --color-secondary: #555;
+  --color-placeholder: #e5e5e5;
+  --radius: 0;
+  --focus-width: 2px;
+  --focus-offset: 3px;
+  --skip-link-padding: 10px 16px;
+
+  /* Navigation and shared page alignment. */
+  --nav-height: 64px;
+  --nav-gap: 28px;
+  --nav-weight: var(--weight-regular);
+  --page-margin: 4vw;
+  --page-max-width: 1200px;
+  --page-top-gap: 64px;
+  --page-bottom-gap: 72px;
+  --section-gap: 48px;
+  --heading-gap: 12px;
+  --paragraph-gap: 16px;
+
+  /* Homepage hero. */
+  --hero-width: 100%;
+  --hero-height: 100svh;
+  --hero-position: center;
+
+  /* Homepage gallery. Match the initial page gutters independently. */
+  --gallery-width: calc(100% - 8vw);
+  --gallery-max-width: 1200px;
+  --gallery-columns: 2;
+  --gallery-column-gap: 36px;
+  --gallery-row-gap: 32px;
+  --gallery-top-gap: 32px;
+  --thumbnail-ratio: 3 / 2;
+  --card-title-gap: 10px;
+
+  /* Project detail text. */
+  --project-title-max-width: 100%;
+  --project-subtitle-max-width: 100%;
+  --project-description-width: 100%;
+  --project-description-max-width: 1200px;
+  --project-text-alignment: left;
+  --project-credit-gap: 10px;
+
+  /* Project detail media. Widths are relative to the centered stack. */
+  --project-media-max-width: 2000px;
+  --project-image-width: 100%;
+  --project-image-gap: 16px;
+  --project-image-radius: 4px;
+  --project-image-border: 1px solid #ECECEC;
+  --project-image-shadow: 0 2px 4px -1px #F0F0F0;
+  --project-video-width: 75%;
+  --video-ratio: 16 / 9;
+
+  /* About and CV. */
+  --text-max-width: 800px;
+  --body-line-width: 76ch;
+  --title-max-width: 30ch;
+  --portrait-max-width: 480px;
+  --cv-height: clamp(420px, 80vh, 1100px);
+
+  /* Restrained hover effects. */
+  --hover-opacity: 0.88;
+  --transition-duration: 200ms;
+  --underline-offset: 0.2em;
+  --underline-width: 1px;
+}
+
+/* Keep a full-height hero on browsers without small viewport units. */
+@supports not (height: 100svh) {
+  :root {
+    --hero-height: 100vh;
+  }
+}
+
+/* Tablet. CSS media queries use literal breakpoint values. */
+@media (768px <= width < 1024px) {
+  :root {
+    --gallery-columns: 2;
+    --page-top-gap: 52px;
+    --section-gap: 40px;
+  }
+}
+
+/* Mobile. Desktop defaults apply at 1024px and above. */
+@media (width < 768px) {
+  :root {
+    --size-h1: 32px;
+    --size-h2: 20px;
+    --size-h3: 16px;
+    --size-subtitle: 16px;
+    --size-body: 15px;
+    --size-card: 15px;
+    --size-nav: 14px;
+    --nav-height: 56px;
+    --nav-gap: 20px;
+    --page-top-gap: 40px;
+    --page-bottom-gap: 48px;
+    --gallery-columns: 1;
+    --gallery-top-gap: 24px;
+    --section-gap: 32px;
+    --project-image-width: 100%;
+    --project-video-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-duration: 0ms;
+  }
+}

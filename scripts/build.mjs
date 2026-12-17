@@ -51,10 +51,11 @@ function image({ src, alt, width, height }, { className = "", lazy = true } = {}
 }
 
 function home() {
-  const cards = projects.map(({ slug, title, cardTitle, thumbnail }) => `
+  const cards = projects.map(({ slug, title, cardTitle, cardDescription, thumbnail }) => `
       <a class="project-card" href="${escape(slug)}.html">
         ${image({ ...thumbnail, alt: "" })}
-        <span class="card-title">${escape(cardTitle ?? title)}</span>
+        <span class="card-title">${escape(cardTitle ?? title)}</span>${cardDescription ? `
+        <span class="card-description">${escape(cardDescription)}</span>` : ""}
       </a>`).join("");
   return layout({
     title: name,
@@ -78,7 +79,7 @@ function projectVideo({ type, src, title, width, height }) {
   return `<div class="video-frame"${aspect}>${player}</div>`;
 }
 
-function projectPage({ title, subtitle, description, credits, images, videos }) {
+function projectPage({ title, heading = title, subtitle, description, credits, images, videos }) {
   const attribution = credits.length ? `
     <div class="prose">
       <div class="credits" role="group" aria-label="Project credits">
@@ -103,7 +104,7 @@ function projectPage({ title, subtitle, description, credits, images, videos }) 
     description: subtitle,
     content: `<main id="main" class="container page">
     <header class="project-header">
-      <h1>${escape(title)}</h1>
+      <h1>${escape(heading)}</h1>
       <p class="subtitle">${escape(subtitle)}</p>
     </header>
     <!--

@@ -10,6 +10,11 @@ body {
   letter-spacing: var(--tracking-body);
 }
 
+::selection {
+  background-color: var(--color-selection-background);
+  color: var(--color-selection-text);
+}
+
 h1, h2, h3, p, figure { margin: 0; }
 
 h1 {
@@ -114,7 +119,13 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 .card-title {
   display: block;
   margin-block-start: var(--card-title-gap);
-  font: var(--weight-medium) var(--size-card)/var(--line-heading) var(--font-heading);
+  font: var(--weight-regular) var(--size-card)/var(--line-heading) var(--font-heading);
+}
+
+.card-description {
+  display: block;
+  color: var(--color-secondary);
+  font-size: var(--size-body);
 }
 
 @media (hover: hover) {

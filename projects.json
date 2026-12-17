@@ -100,12 +100,13 @@
       "Micah Davis (diagram design and terms writing)",
       "Junyi Yu (photography)",
       "Ella Guidry (voice acting)"
-    ]
+    ],
+    "cardDescription": "Speculative design for neural privacy"
   },
   {
     "id": 2,
     "slug": "project-2",
-    "order": 2,
+    "order": 4,
     "title": "A Dissociated Mind",
     "cardTitle": "Dissociated Mind",
     "subtitle": "A Future Where We Dissociate with Our Bodies.",
@@ -115,10 +116,10 @@
       "This project uses depersonalization-derealization disorder (DPDR) as a lens to magnify the harmful consequences of screen use. Through the narrative of a young person in despair from the 2050s, along with an interactive installation simulating the suffocating experience living in this speculative world, the project leads the audience to reflect on their own behaviors regarding digital interfaces and dissociation with physical reality."
     ],
     "thumbnail": {
-      "src": "assets/thumbnails/Dissociated_2.jpg",
+      "src": "assets/thumbnails/Dissociated_2_1.jpg",
       "alt": "A performer faces her reflection in the blue-lit installation.",
-      "width": 3673,
-      "height": 2755
+      "width": 1200,
+      "height": 852
     },
     "images": [
       {
@@ -170,12 +171,13 @@
         "title": "A Dissociated Mind narrative video"
       }
     ],
-    "credits": []
+    "credits": [],
+    "cardDescription": "Staging dissociation through interactive installation"
   },
   {
     "id": 4,
     "slug": "project-4",
-    "order": 3,
+    "order": 2,
     "title": "TUI WooGu",
     "subtitle": "A tangible learning experience for food education and embodied interaction.",
     "description": [
@@ -192,14 +194,15 @@
     "videos": [],
     "credits": [
       "Jiaxin Wang, Yili Wen, Hongni Ye, Liang He, Min Fan, and Xin Tong. 2025. “I Want to Use Technology to Help Farmers in the Future”: Enhancing Children’s Understanding of Farming through Tangible User Interfaces and Embodied Interaction. Proceedings of the 24th Interaction Design and Children (IDC ’25), 69–80. https://doi.org/10.1145/3713043.3728865"
-    ]
+    ],
+    "cardDescription": "A farming game with sensor-equipped tools"
   },
   {
     "id": 5,
     "slug": "project-5",
-    "order": 4,
+    "order": 3,
     "title": "“The Patient Character and I Can Understand Each Other”: Learning Mindful Eating for Binge-Eating Through Helping a Relatable AI Patient",
-    "cardTitle": "Mindful Line",
+    "cardTitle": "MindfuLine",
     "subtitle": "MindfuLine is a tangible AI voice experience that teaches mindful-eating concepts through role-play.",
     "description": [
       "Mindful-eating psychoeducation can help people understand and reflect on their eating experiences. Although HCI has explored technologies for eating-disorder recovery and mindful-eating practice, less is known about how interactive systems can support such learning and reflection. We present MindfuLine, a tangible AI voice experience in which users role-play an intern at a fictional hospital.",
@@ -251,9 +254,11 @@
     ],
     "videos": null,
     "credits": [
-      "NibbleBuddy: A Fragmented Plate and Soft Robotic Dining Companion for Eating Disorder. Position paper accepted to the DIS ’26 workshop Beyond Interfaces: The Future of Edible Interactions.",
-      "MindfuLine manuscript submitted to CHI ’27."
-    ]
+      "MindfuLine: “The Patient Character and I Can Understand Each Other”.",
+      "Manuscript submitted to CHI ’27, major revision required. Revision resubmitted, currently under round 2 review."
+    ],
+    "cardDescription": "Mindful eating through AI role-play",
+    "heading": "MindfuLine: “The Patient Character and I Can Understand Each Other”"
   },
   {
     "id": 6,
@@ -311,7 +316,8 @@
       }
     ],
     "videos": null,
-    "credits": []
+    "credits": [],
+    "cardDescription": "Sewing for grounding and expression"
   },
   {
     "id": 7,
@@ -330,6 +336,7 @@
     },
     "images": [],
     "videos": null,
-    "credits": []
+    "credits": [],
+    "cardDescription": "Learning crochet with AI guidance"
   }
 ]

@@ -15,11 +15,6 @@ body {
   color: var(--color-selection-text);
 }
 
-html.mouse-selection-released ::selection {
-  background-color: transparent;
-  color: currentColor;
-}
-
 h1, h2, h3, p, figure { margin: 0; }
 
 h1 {

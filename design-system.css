@@ -77,8 +77,8 @@
   --gallery-row-gap: 32px;
   --gallery-top-gap: 32px;
   --thumbnail-ratio: 3 / 2;
-  --card-title-gap: 10px;
-  --card-description-gap: 6px;
+  --card-title-gap: 13px;
+  --card-description-gap: 2px;
 
   /* Project detail text. */
   --project-title-max-width: 100%;

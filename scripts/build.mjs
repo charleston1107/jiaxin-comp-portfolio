@@ -30,10 +30,10 @@ function layout({ title, page, description, content }) {
   <a href="#main" class="skip-link">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html"${current("home")}>${name}</a>
+      <a class="brand" href="index.html"${current("home")}><span class="nav-label">${name}</span></a>
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="about.html"${current("about")}>About</a>
-        <a href="cv.html"${current("cv")}>CV</a>
+        <a href="about.html"${current("about")}><span class="nav-label">About</span></a>
+        <a href="cv.html"${current("cv")}><span class="nav-label">CV</span></a>
       </nav>
     </div>
   </header>
@@ -53,7 +53,7 @@ function image({ src, alt, width, height }, { className = "", lazy = true } = {}
 function home() {
   const cards = projects.map(({ slug, title, cardTitle, cardDescription, thumbnail }) => `
       <a class="project-card" href="${escape(slug)}.html">
-        ${image({ ...thumbnail, alt: "" })}
+        <span class="card-image">${image({ ...thumbnail, alt: "" })}</span>
         <span class="card-title">${escape(cardTitle ?? title)}</span>${cardDescription ? `
         <span class="card-description">${escape(cardDescription)}</span>` : ""}
       </a>`).join("");

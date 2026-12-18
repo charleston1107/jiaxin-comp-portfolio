@@ -107,6 +107,11 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
   padding-block: var(--gallery-top-gap) var(--page-bottom-gap);
 }
 
+.card-image {
+  display: block;
+  position: relative;
+}
+
 .project-card img {
   inline-size: 100%;
   aspect-ratio: var(--thumbnail-ratio);
@@ -126,16 +131,18 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 
 .card-description {
   display: block;
+  position: relative;
+  inline-size: fit-content;
   margin-block-start: var(--card-description-gap);
   color: var(--color-secondary);
   font: var(--weight-light) var(--size-body)/var(--line-body) var(--font-body);
 }
 
 @media (hover: hover) {
-  .header-inner a:hover { text-decoration: underline; }
-  .project-card img:hover { opacity: var(--hover-opacity); }
+  .nav-label { position: relative; }
+  .card-image:hover img { opacity: var(--hover-opacity); }
 
-  .card-title::after {
+  :is(.card-title, .nav-label, .card-image)::after {
     content: "";
     position: absolute;
     inset: -2px -4px;
@@ -152,7 +159,25 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
     transition: background-size var(--card-title-hover-duration) ease;
   }
 
-  .card-title:hover::after { --outline-length: 100%; }
+  .card-image::after { inset: -2px; }
+
+  .card-description::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    block-size: var(--underline-width);
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: center;
+    pointer-events: none;
+    transition: transform var(--card-title-hover-duration) ease;
+  }
+
+  .card-description:hover::after { transform: scaleX(1); }
+
+  .card-title:hover::after,
+  .card-image:hover::after,
+  .header-inner a:hover .nav-label::after { --outline-length: 100%; }
 }
 
 .page {

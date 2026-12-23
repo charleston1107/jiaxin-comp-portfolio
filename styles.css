@@ -218,7 +218,7 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
   display: grid;
   gap: var(--project-credit-gap);
   color: var(--color-secondary);
-  font: var(--weight-regular) var(--size-caption)/var(--line-caption) var(--font-body);
+  font: var(--weight-regular) var(--size-body)/var(--line-caption) var(--font-body);
 }
 
 .media-stack {

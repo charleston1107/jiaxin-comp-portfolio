@@ -23,13 +23,13 @@
   --weight-regular: 400;
   --weight-medium: 500;
   --size-h1: 48px;
-  --size-h2: 20px;
-  --size-h3: 15px;
+  --size-h2: 24px;
+  --size-h3: 18px;
   --size-subtitle: 18px;
-  --size-body: 13px;
-  --size-card: 17px;
-  --size-nav: 16px;
-  --size-caption: 12px;
+  --size-body: 14px;
+  --size-card: 18px;
+  --size-nav: 18px;
+  --size-caption: 13px;
   --line-h1: 1.12;
   --line-heading: 1.25;
   --line-subtitle: 1.4;
@@ -57,7 +57,7 @@
   --nav-gap: 28px;
   --nav-weight: var(--weight-regular);
   --page-margin: 4vw;
-  --page-max-width: 1200px;
+  --page-max-width: 1600px;
   --page-top-gap: 64px;
   --page-bottom-gap: 72px;
   --section-gap: 48px;

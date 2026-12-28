@@ -1,6 +1,6 @@
 # Portfolio design guide
 
-The site builds to nine static HTML pages. Node.js is used only to generate the pages. The published site needs no framework, client-side JavaScript, or package installation.
+The site builds to ten static HTML pages. Node.js is used only to generate the pages. The published site needs no framework, client-side JavaScript, or package installation.
 
 ## Preview and build
 
@@ -48,6 +48,32 @@ Edit [projects.json](projects.json). Give each project a unique `id` and `slug`.
 - Put collaborator credits or source publication details in the `credits` array. An empty array omits the credit text.
 
 To add a project, duplicate a data entry, update its fields, copy its assets into the new site, and rebuild. The generator adds its gallery link and detail page. If you change a slug or remove an entry, also delete its obsolete generated HTML file before publishing.
+
+## Interactive project banners
+
+Edit the project's optional `banners` array in `projects.json`. Add the image under `assets/projects/` and use its site-relative path. For example, to add a tool after the first image, use this field inside the project entry.
+
+```json
+"banners": [
+  {
+    "image": "assets/projects/Embroidery/preview.webp",
+    "alt": "Qiang embroidery pattern editor",
+    "width": 1600,
+    "height": 900,
+    "url": "https://example.com/",
+    "buttonText": "Explore the Tool",
+    "afterImageIndex": 0
+  }
+]
+```
+
+Replace the example URL with the application's full HTTPS address. The entire banner opens it in a new tab. Use the image's pixel dimensions for the HTML width and height. Cloth Tiger retains its original 2800 × 1200 HTML attributes. CSS controls the visible crop.
+
+The placement index is zero-based and counts only entries in `images`. Use 0 after the first image, 4 after the fifth, or -1 before all images. Banners at the same index appear in array order. Videos follow the image and banner sequence. Edit individual entries or remove the array to hide all banners. Set `hideFromGallery` to true to keep a project page available without a homepage card.
+
+Adjust `--project-image-width`, `--project-image-gap`, `--banner-ratio`, and `--banner-button-*` in `design-system.css`. The mobile overrides apply below 768px. The `.project-banner` rules in `styles.css` control alignment, cropping, and hover behavior.
+
+Run `node scripts/build.mjs` after data or template changes. The script reads `projects.json` and regenerates `index.html`, `about.html`, `cv.html`, and each project HTML file. It replaces manual HTML edits, so put persistent markup in `scripts/build.mjs` and project content in the data file.
 
 ## GitHub Pages
 

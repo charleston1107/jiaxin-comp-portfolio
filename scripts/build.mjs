@@ -51,7 +51,7 @@ function image({ src, alt, width, height }, { className = "", lazy = true } = {}
 }
 
 function home() {
-  const cards = projects.map(({ slug, title, cardTitle, cardDescription, thumbnail }) => `
+  const cards = projects.filter(project => !project.hideFromGallery).map(({ slug, title, cardTitle, cardDescription, thumbnail }) => `
       <a class="project-card" href="${escape(slug)}.html">
         <span class="card-image">${image({ ...thumbnail, alt: "" })}</span>
         <span class="card-title">${escape(cardTitle ?? title)}</span>${cardDescription ? `
@@ -79,7 +79,48 @@ function projectVideo({ type, src, title, width, height }) {
   return `<div class="video-frame"${aspect}>${player}</div>`;
 }
 
-function projectPage({ title, heading = title, subtitle, description, credits, images, videos }) {
+function projectBanner({ image: src, alt, width, height, url, buttonText }) {
+  if (!["https:", "http:"].includes(new URL(url).protocol)) {
+    throw new Error(`Invalid banner URL: ${url}`);
+  }
+  return `<a class="project-banner"
+        href="${escape(url)}"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        <img class="project-banner-image"
+            src="${escape(src)}"
+            alt="${escape(alt)}"
+            width="${escape(width)}"
+            height="${escape(height)}"
+            loading="lazy"
+            decoding="async">
+
+        <span class="project-banner-button">
+          ${escape(buttonText)}
+          <span class="project-banner-arrow" aria-hidden="true">↗</span>
+        </span>
+
+      </a>`;
+}
+
+function projectMedia(images, banners) {
+  const slots = Array.from({ length: images.length + 1 }, () => []);
+  for (const banner of banners) {
+    const index = banner.afterImageIndex;
+    if (!Number.isInteger(index) || index < -1 || index >= images.length) {
+      throw new Error(`Invalid banner placement: ${index}`);
+    }
+    slots[index + 1].push(projectBanner(banner));
+  }
+  const media = [...slots[0]];
+  images.forEach((asset, index) => {
+    media.push(image(asset, { className: "detail-image" }), ...slots[index + 1]);
+  });
+  return media;
+}
+
+function projectPage({ title, heading = title, subtitle, description, credits, images, videos, banners = [] }) {
   const attribution = credits.length ? `
     <div class="prose">
       <div class="credits" role="group" aria-label="Project credits">
@@ -94,7 +135,7 @@ function projectPage({ title, heading = title, subtitle, description, credits, i
   if (videos && !videos.length) {
     players.push('<div class="video-frame video-placeholder"><p>Video unavailable</p></div>');
   }
-  const media = [...images.map((asset) => image(asset, { className: "detail-image" })), ...players];
+  const media = [...projectMedia(images, banners), ...players];
   const mediaStack = media.length ? `
     <div class="media-stack">
       ${media.join("\n      ")}

@@ -97,6 +97,7 @@
       }
     ],
     "credits": [
+      "Jiaxin Wang (project lead, designer, 3D animation director)",
       "Micah Davis (diagram design and terms writing)",
       "Junyi Yu (photography)",
       "Ella Guidry (voice acting)"
@@ -190,10 +191,47 @@
       "width": 2700,
       "height": 1800
     },
-    "images": [],
+    "images": [
+      {
+        "src": "assets/projects/WooGu_4/WooGu_cover.png",
+        "alt": "WooGu, portfolio board 1",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/WooGu_4/WooGu_02.png",
+        "alt": "WooGu, portfolio board 2",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/WooGu_4/WooGu_03.png",
+        "alt": "WooGu, portfolio board 3",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/WooGu_4/WooGu_04.png",
+        "alt": "WooGu, portfolio board 4",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/WooGu_4/WooGu_05.png",
+        "alt": "WooGu, portfolio board 5",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/WooGu_4/WooGu_06.png",
+        "alt": "WooGu, portfolio board 6",
+        "width": 4000,
+        "height": 2250
+      }
+    ],
     "videos": [],
     "credits": [
-      "Jiaxin Wang, Yili Wen, Hongni Ye, Liang He, Min Fan, and Xin Tong. 2025. “I Want to Use Technology to Help Farmers in the Future”: Enhancing Children’s Understanding of Farming through Tangible User Interfaces and Embodied Interaction. Proceedings of the 24th Interaction Design and Children (IDC ’25), 69–80. https://doi.org/10.1145/3713043.3728865"
+      "Yili Wen, Jiaxin Wang, Hongni Ye, Liang He, Min Fan, and Xin Tong. 2025. “I Want to Use Technology to Help Farmers in the Future”: Enhancing Children’s Understanding of Farming through Tangible User Interfaces and Embodied Interaction. Proceedings of the 24th Interaction Design and Children (IDC ’25), 69–80. https://doi.org/10.1145/3713043.3728865"
     ],
     "cardDescription": "Farming education with embodied interaction"
   },
@@ -216,37 +254,37 @@
     },
     "images": [
       {
-        "src": "assets/projects/MindfuLine_5/MindfuLine_P1_compressed.webp",
+        "src": "assets/projects/MindfuLine_5/MindfuLine_00.webp",
         "alt": "Mindful Line, portfolio board 1",
         "width": 4000,
         "height": 2250
       },
       {
-        "src": "assets/projects/MindfuLine_5/MindfuLine_P2_compressed.webp",
+        "src": "assets/projects/MindfuLine_5/MindfuLine_01.webp",
         "alt": "Mindful Line, portfolio board 2",
         "width": 4000,
         "height": 2250
       },
       {
-        "src": "assets/projects/MindfuLine_5/MindfuLine_P3.webp",
+        "src": "assets/projects/MindfuLine_5/MindfuLine_02.webp",
         "alt": "Mindful Line, portfolio board 3",
         "width": 4000,
         "height": 2250
       },
       {
-        "src": "assets/projects/MindfuLine_5/MindfuLine_P4.webp",
+        "src": "assets/projects/MindfuLine_5/MindfuLine_03.webp",
         "alt": "Mindful Line, portfolio board 4",
         "width": 4000,
         "height": 2250
       },
       {
-        "src": "assets/projects/MindfuLine_5/MindfuLine_P5_compressed.webp",
+        "src": "assets/projects/MindfuLine_5/MindfuLine_04.webp",
         "alt": "Mindful Line, portfolio board 5",
         "width": 4000,
         "height": 2250
       },
       {
-        "src": "assets/projects/MindfuLine_5/MindfuLine_P6.webp",
+        "src": "assets/projects/MindfuLine_5/MindfuLine_05.png",
         "alt": "Mindful Line, portfolio board 6",
         "width": 4000,
         "height": 2250
@@ -337,6 +375,71 @@
     "images": [],
     "videos": null,
     "credits": [],
-    "cardDescription": "Learning crochet with AI guidance"
+    "cardDescription": "Learning crochet with AI guidance",
+    "hideFromGallery": true
+  },
+  {
+    "id": 8,
+    "slug": "project-8",
+    "order": 7,
+    "title": "Cloth Tiger",
+    "heading": "Chinese Cloth Tiger",
+    "cardTitle": "Chinese Cloth Tiger",
+    "cardDescription": "Classification and pattern design tool",
+    "subtitle": "Classification and pattern design tool for Chinese Cloth Tiger at different levels of difficulties.",
+    "description": [
+      "Classification and pattern design tool for Chinese Cloth Tiger at different levels of difficulties."
+    ],
+    "thumbnail": {
+      "src": "assets/thumbnails/Tiger_7.png",
+      "alt": "Chinese Cloth Tiger",
+      "width": 1200,
+      "height": 783
+    },
+    "images": [
+      {
+        "src": "assets/projects/Tiger_7/Cloth_Tiger_cover.png",
+        "alt": "Cloth Tiger, portfolio board 0",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Tiger_7/Cloth_Tiger_00.png",
+        "alt": "Cloth Tiger, portfolio board 1",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Tiger_7/Cloth_Tiger_01.png",
+        "alt": "Cloth Tiger, portfolio board 2",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Tiger_7/Cloth_Tiger_02.png",
+        "alt": "Cloth Tiger, portfolio board 3",
+        "width": 4000,
+        "height": 2250
+      },
+      {
+        "src": "assets/projects/Tiger_7/Cloth_Tiger_03.png",
+        "alt": "Cloth Tiger, portfolio board 4",
+        "width": 4000,
+        "height": 2250
+      }
+    ],
+    "banners": [
+      {
+        "image": "assets/projects/Tiger_7/Cloth_Tiger_web_banner.png",
+        "alt": "Chinese Cloth Tiger web application",
+        "width": 2800,
+        "height": 1200,
+        "url": "https://tiger.charleston-wang.com/",
+        "buttonText": "Explore the Tool",
+        "afterImageIndex": 4
+      }
+    ],
+    "credits": [],
+    "videos": null
   }
 ]

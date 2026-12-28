@@ -111,6 +111,14 @@
   --card-title-hover-duration: 500ms;
   --underline-offset: 0.2em;
   --underline-width: 1px;
+
+  /* Interactive Project Banner */
+
+  --banner-ratio: 16 / 9;
+  --banner-button-offset: 24px;
+  --banner-button-gap: 20px;
+  --banner-button-padding: 12px 20px;
+  --banner-button-size: 16px;
 }
 
 /* Keep a full-height hero on browsers without small viewport units. */
@@ -147,6 +155,12 @@
     --section-gap: 32px;
     --project-image-width: 100%;
     --project-video-width: 100%;
+
+    --banner-ratio: 16 / 9;
+    --banner-button-offset: 12px;
+    --banner-button-gap: 12px;
+    --banner-button-padding: 8px 12px;
+    --banner-button-size: 13px;
   }
 }
 
